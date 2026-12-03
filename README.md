@@ -2,7 +2,7 @@
 
 Sistem lokal untuk memeriksa, menerbitkan, dan mencabut sertifikat kegiatan. Misalnya, HR menerima PDF dari peserta workshop. HR cukup memilih PDF tersebut di halaman **Pemeriksaan** untuk mengetahui apakah berkas cocok dengan catatan panitia dan masih berlaku. Browser menghitung sidik SHA-256 di perangkat pengguna. Yang dikirim ke server untuk pemeriksaan hanya sidik berkas.
 
-<a href="docs/pemeriksaan.jpg"><img src="docs/pemeriksaan.jpg" alt="Halaman pemeriksaan sertifikat pada browser" height="200"></a>
+<a href="docs/pemeriksaan.jpg"><img src="docs/pemeriksaan.jpg" alt="Halaman pemeriksaan sertifikat pada browser" height="400"></a>
 
 ## Menjalankan aplikasi
 
@@ -23,17 +23,17 @@ Buka [Registri Sertifikat Digital di browser](http://127.0.0.1:4173). Server oto
 
 1. **Periksa contoh.** Di **Pemeriksaan**, klik **Periksa contoh**. Statusnya **Valid** dengan kode kegiatan `WORKSHOP-2026`. Buka **Riwayat sertifikat** untuk melihat transaksi penerbitan.
 
-   <a href="docs/hasil-valid.jpg"><img src="docs/hasil-valid.jpg" alt="Hasil pemeriksaan sertifikat Workshop Teknologi Blockchain dengan status Valid" height="200"></a>
+   <a href="docs/hasil-valid.jpg"><img src="docs/hasil-valid.jpg" alt="Hasil pemeriksaan sertifikat Workshop Teknologi Blockchain dengan status Valid" height="400"></a>
 
 2. **Bandingkan dua berkas.** Pilih `examples/sertifikat-diubah.txt`, lalu klik **Periksa sertifikat**. Pada sesi baru hasilnya **Tidak terdaftar**. Nomor dokumennya berbeda satu digit dari sertifikat contoh. Anda juga bisa menyeret berkas ke area pilihan. Batas ukuran per berkas adalah 20 MiB.
 3. **Terbitkan sertifikat sendiri.** Di **Kelola sertifikat → Terbitkan**, pilih akun 1, isi kode kegiatan, lalu pilih PDF final milik Anda. Klik **Terbitkan sertifikat**. Setelah transaksi terkonfirmasi, aplikasi menampilkan hash transaksi, blok, gas, dan status. Satu kontrak mengelola banyak sertifikat.
 4. **Lihat dampak pencabutan.** Masuk ke **Kelola sertifikat → Cabut**, pilih akun panitia penerbit dan berkas yang sama. Periksa nama berkas lalu konfirmasi. Status menjadi **Dicabut**. Riwayat mencatat penerbitan dan pencabutan.
 
-   <a href="docs/pencabutan.jpg"><img src="docs/pencabutan.jpg" alt="Status Dicabut beserta riwayat penerbitan dan pencabutan sertifikat" height="200"></a>
+   <a href="docs/pencabutan.jpg"><img src="docs/pencabutan.jpg" alt="Status Dicabut beserta riwayat penerbitan dan pencabutan sertifikat" height="400"></a>
 
 5. **Atur panitia lain.** Di **Akses panitia**, pilih akun 2 dan **Aktifkan penerbit**, lalu **Simpan izin**. Akun 2 kini bisa menerbitkan berkas baru. Menonaktifkan izin menghentikan penerbitan dan pencabutan oleh akun tersebut. Sertifikat yang telah diterbitkan tetap dapat diperiksa.
 
-   <a href="docs/akses-panitia.jpg"><img src="docs/akses-panitia.jpg" alt="Halaman Akses panitia setelah admin memperbarui izin penerbit" height="200"></a>
+   <a href="docs/akses-panitia.jpg"><img src="docs/akses-panitia.jpg" alt="Halaman Akses panitia setelah admin memperbarui izin penerbit" height="400"></a>
 
 | Status | Arti |
 |---|---|
@@ -43,7 +43,7 @@ Buka [Registri Sertifikat Digital di browser](http://127.0.0.1:4173). Server oto
 
 ## Stack dan alur data
 
-| Komponen | Tanggung jawab |
+| Komponen | Fungsi |
 |---|---|
 | HTML, CSS, JavaScript, ikon SVG | Menampilkan antarmuka monokrom yang menyesuaikan ukuran layar. Web Crypto menghitung SHA-256 di browser. |
 | Node.js, HTTP lokal | Menyajikan aset web dan API, memvalidasi permintaan, mengirim transaksi, serta mengembalikan status dan event. |
@@ -80,7 +80,7 @@ Jalankan `npm test` untuk mengulang 13 pengujian integrasi HTTP dan EVM. Cakupan
 
 ## Kredit dan pembagian peran
 
-| Anggota kelompok | NPM | Lingkup tanggung jawab proyek |
+| Anggota kelompok | NPM | Kontribusi dalam project |
 |---|---|---|
 | Irfan Riyanto | 6623600070 | Kontrak Solidity, otorisasi, dan riwayat perubahan status. |
 | Gusti Ayu | 6623600005 | Antarmuka aplikasi dan integrasi Web3 untuk operasi sertifikat. |
