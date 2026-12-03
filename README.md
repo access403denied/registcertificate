@@ -2,7 +2,7 @@
 
 Sistem lokal untuk memeriksa, menerbitkan, dan mencabut sertifikat kegiatan. Misalnya, HR menerima PDF dari peserta workshop. HR cukup memilih PDF tersebut di halaman **Pemeriksaan** untuk mengetahui apakah berkas cocok dengan catatan panitia dan masih berlaku. Browser menghitung sidik SHA-256 di perangkat pengguna. Yang dikirim ke server untuk pemeriksaan hanya sidik berkas.
 
-![Halaman pemeriksaan sertifikat pada browser](docs/pemeriksaan.jpg)
+<a href="docs/pemeriksaan.jpg"><img src="docs/pemeriksaan.jpg" alt="Halaman pemeriksaan sertifikat pada browser" height="200"></a>
 
 ## Menjalankan aplikasi
 
@@ -23,17 +23,17 @@ Buka [Registri Sertifikat Digital di browser](http://127.0.0.1:4173). Server oto
 
 1. **Periksa contoh.** Di **Pemeriksaan**, klik **Periksa contoh**. Statusnya **Valid** dengan kode kegiatan `WORKSHOP-2026`. Buka **Riwayat sertifikat** untuk melihat transaksi penerbitan.
 
-   ![Hasil pemeriksaan sertifikat Workshop Teknologi Blockchain dengan status Valid](docs/hasil-valid.jpg)
+   <a href="docs/hasil-valid.jpg"><img src="docs/hasil-valid.jpg" alt="Hasil pemeriksaan sertifikat Workshop Teknologi Blockchain dengan status Valid" height="200"></a>
 
 2. **Bandingkan dua berkas.** Pilih `examples/sertifikat-diubah.txt`, lalu klik **Periksa sertifikat**. Pada sesi baru hasilnya **Tidak terdaftar**. Nomor dokumennya berbeda satu digit dari sertifikat contoh. Anda juga bisa menyeret berkas ke area pilihan. Batas ukuran per berkas adalah 20 MiB.
 3. **Terbitkan sertifikat sendiri.** Di **Kelola sertifikat → Terbitkan**, pilih akun 1, isi kode kegiatan, lalu pilih PDF final milik Anda. Klik **Terbitkan sertifikat**. Setelah transaksi terkonfirmasi, aplikasi menampilkan hash transaksi, blok, gas, dan status. Satu kontrak mengelola banyak sertifikat.
 4. **Lihat dampak pencabutan.** Masuk ke **Kelola sertifikat → Cabut**, pilih akun panitia penerbit dan berkas yang sama. Periksa nama berkas lalu konfirmasi. Status menjadi **Dicabut**. Riwayat mencatat penerbitan dan pencabutan.
 
-   ![Status Dicabut beserta riwayat penerbitan dan pencabutan sertifikat](docs/pencabutan.jpg)
+   <a href="docs/pencabutan.jpg"><img src="docs/pencabutan.jpg" alt="Status Dicabut beserta riwayat penerbitan dan pencabutan sertifikat" height="200"></a>
 
 5. **Atur panitia lain.** Di **Akses panitia**, pilih akun 2 dan **Aktifkan penerbit**, lalu **Simpan izin**. Akun 2 kini bisa menerbitkan berkas baru. Menonaktifkan izin menghentikan penerbitan dan pencabutan oleh akun tersebut. Sertifikat yang telah diterbitkan tetap dapat diperiksa.
 
-   ![Halaman Akses panitia setelah admin memperbarui izin penerbit](docs/akses-panitia.jpg)
+   <a href="docs/akses-panitia.jpg"><img src="docs/akses-panitia.jpg" alt="Halaman Akses panitia setelah admin memperbarui izin penerbit" height="200"></a>
 
 | Status | Arti |
 |---|---|
@@ -80,7 +80,7 @@ Jalankan `npm test` untuk mengulang 13 pengujian integrasi HTTP dan EVM. Cakupan
 
 ## Kredit dan pembagian peran
 
-| Kontributor | NPM | Lingkup tanggung jawab proyek |
+| Anggota kelompok | NPM | Lingkup tanggung jawab proyek |
 |---|---|---|
 | Irfan Riyanto | 6623600070 | Kontrak Solidity, otorisasi, dan riwayat perubahan status. |
 | Gusti Ayu | 6623600005 | Antarmuka aplikasi dan integrasi Web3 untuk operasi sertifikat. |
