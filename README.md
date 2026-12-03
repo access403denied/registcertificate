@@ -45,7 +45,7 @@ Buka [Registri Sertifikat Digital di browser](http://127.0.0.1:4173). Server oto
 
 | Komponen | Fungsi |
 |---|---|
-| HTML, CSS, JavaScript, ikon SVG | Menampilkan antarmuka monokrom yang menyesuaikan ukuran layar. Web Crypto menghitung SHA-256 di browser. |
+| HTML, CSS, JavaScript | Menampilkan antarmuka monokrom yang menyesuaikan ukuran layar. Web Crypto menghitung SHA-256 di browser. |
 | Node.js, HTTP lokal | Menyajikan aset web dan API, memvalidasi permintaan, mengirim transaksi, serta mengembalikan status dan event. |
 | ethers.js 6.15.0 | Menghubungkan API ke akun dan kontrak, membaca data, serta menunggu konfirmasi transaksi. |
 | Hardhat Network 2.26.3 | Menjalankan EVM dan akun latihan di dalam proses server, dengan chain ID 31337. |
