@@ -1,0 +1,6 @@
+SERTIFIKAT KEGIATAN | DATA LATIHAN
+Kode kegiatan  : WORKSHOP-2026
+Nomor dokumen  : DEMO-017
+Peserta        : Peserta Contoh
+Kegiatan       : Workshop Teknologi Blockchain
+Keterangan     : Telah mengikuti workshop.

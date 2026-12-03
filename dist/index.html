@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <title>Pemeriksaan · Registri Sertifikat</title>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Langsung ke isi</a>
+  <aside class="sidebar">
+    <a class="brand" href="#periksa" aria-label="Registri Sertifikat, pemeriksaan">
+      <span class="brand-mark"><svg aria-hidden="true"><use href="/icons.svg#seal"/></svg></span>
+      <span>Registri<span class="brand-sub">Sertifikat Digital</span></span>
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#periksa" data-page="periksa"><svg><use href="/icons.svg#scan"/></svg>Pemeriksaan</a>
+      <a href="#kelola" data-page="kelola"><svg><use href="/icons.svg#folder"/></svg>Kelola sertifikat</a>
+      <a href="#akses" data-page="akses"><svg><use href="/icons.svg#users"/></svg>Akses panitia</a>
+    </nav>
+    <div class="network"><svg><use href="/icons.svg#layers"/></svg><div>Ethereum lokal<small id="network-id">Memuat jaringan…</small></div></div>
+  </aside>
+  <div class="workspace">
+    <header class="top"><div class="crumb">Ruang kerja <svg><use href="/icons.svg#chevron"/></svg> <b id="crumb">Pemeriksaan</b></div><span class="connection" id="connection">Menghubungkan…</span></header>
+    <main id="main" tabindex="-1"><h1 id="title">Pemeriksaan sertifikat</h1><p class="lead" id="lead">Periksa keaslian dan status sertifikat melalui berkas aslinya.</p><div id="page"></div></main>
+  </div>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-text"><form method="dialog"><h2 id="confirm-title"></h2><p id="confirm-text"></p><div class="actions"><button value="no" autofocus>Batal</button><button class="primary" value="yes">Ya, lanjutkan</button></div></form></dialog>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="Aset antarmuka dan informasi jaringan dapat dimuat" time="1.760144" classname="test"/>
+	<testcase name="Contoh dapat diverifikasi beserta bukti penerbitannya" time="0.056002" classname="test"/>
+	<testcase name="Berkas asing memberikan status belum terdaftar" time="0.047846" classname="test"/>
+	<testcase name="Panitia menerbitkan berkas dan riwayat menyimpan hash transaksi" time="0.126401" classname="test"/>
+	<testcase name="Duplikat menghasilkan pesan yang dapat dibaca pengguna" time="0.036354" classname="test"/>
+	<testcase name="Akun tanpa izin ditolak, rekaman tetap kosong" time="0.086383" classname="test"/>
+	<testcase name="Batas kode kegiatan menggunakan 32 byte UTF-8" time="0.095337" classname="test"/>
+	<testcase name="Penerbit lain tidak bisa mencabut sertifikat contoh" time="0.134638" classname="test"/>
+	<testcase name="Pencabutan oleh penerbit menghasilkan riwayat yang berurutan" time="0.138057" classname="test"/>
+	<testcase name="Admin tetap dapat mencabut setelah izin panitia dinonaktifkan" time="0.178468" classname="test"/>
+	<testcase name="Pemberian izin mengaktifkan penerbit baru" time="0.194103" classname="test"/>
+	<testcase name="API menolak hash dan akun yang tidak valid" time="0.008145" classname="test"/>
+	<testcase name="Permintaan lintas origin tidak dapat mengubah izin" time="0.040661" classname="test"/>
+	<!-- tests 13 -->
+	<!-- suites 0 -->
+	<!-- pass 13 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 4308.9188 -->
+</testsuites>

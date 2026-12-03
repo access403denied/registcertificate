@@ -1,0 +1,17 @@
+{
+  "name": "verifikasi-sertifikat-gui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Registri sertifikat dengan antarmuka web dan Ethereum lokal",
+  "engines": { "node": ">=22.13.0 <23" },
+  "scripts": {
+    "start": "node server.js",
+    "compile": "node scripts/compile.js",
+    "test": "node --test tests/gui.test.js"
+  },
+  "dependencies": {
+    "ethers": "6.15.0",
+    "hardhat": "2.26.3",
+    "solc": "0.8.24"
+  }
+}
